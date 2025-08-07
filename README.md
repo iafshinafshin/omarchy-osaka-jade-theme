@@ -9,7 +9,7 @@
 
 ### 2nd way to install
 ```bash
-omarchy-theme-install https://github.com/Justikun/omarchy-osaka-jade-theme.git
+omarchy-theme-install https://github.com/iafshinafshin/omarchy-osaka-jade-theme.git
 ```
 
 ## Preview
